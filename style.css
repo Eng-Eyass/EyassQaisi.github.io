@@ -478,3 +478,42 @@ footer {
   background: rgba(13, 29, 45, 0.88);
   border: 1px solid rgba(56, 217, 197, 0.3);
 }
+
+
+/* Areas of Expertise Background */
+
+.expertise-section {
+  position: relative;
+
+  background-image:
+    linear-gradient(
+      rgba(7, 17, 30, 0.78),
+      rgba(7, 17, 30, 0.90)
+    ),
+    url("./areas-expertise-bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+}
+
+/* Keep the section content visible */
+
+.expertise-section .section-heading,
+.expertise-section .cards {
+  position: relative;
+  z-index: 1;
+}
+
+/* Expertise cards */
+
+.expertise-section .card {
+  background: rgba(13, 29, 45, 0.88);
+  border: 1px solid rgba(56, 217, 197, 0.35);
+  backdrop-filter: blur(3px);
+}
+
+.expertise-section .card:hover {
+  border-color: var(--accent);
+}
