@@ -585,3 +585,19 @@ footer {
   border-color: var(--accent);
 }
 
+/* 03 - CONTROL SYSTEM PLATFORMS */
+
+.control-systems-section {
+    position: relative;
+    background-image:
+        linear-gradient(
+            rgba(5, 15, 30, 0.82),
+            rgba(5, 15, 30, 0.88)
+        ),
+        url("./control-systems.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
