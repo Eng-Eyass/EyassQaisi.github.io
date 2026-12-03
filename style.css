@@ -480,17 +480,20 @@ footer {
 }
 
 
-/* Areas of Expertise Background */
+/* =========================================
+   PROFESSIONAL JOURNEY BACKGROUND
+   Image: expertise.png
+========================================= */
 
-.expertise-section {
+.journey-section {
   position: relative;
 
   background-image:
     linear-gradient(
-      rgba(7, 17, 30, 0.78),
+      rgba(7, 17, 30, 0.82),
       rgba(7, 17, 30, 0.90)
     ),
-    url("./areas-expertise-bg.png");
+    url("./expertise.png");
 
   background-size: cover;
   background-position: center;
@@ -498,22 +501,50 @@ footer {
   background-attachment: scroll;
 }
 
-/* Keep the section content visible */
+/* Keep timeline content readable */
 
-.expertise-section .section-heading,
-.expertise-section .cards {
+.journey-section .timeline {
   position: relative;
   z-index: 1;
 }
 
-/* Expertise cards */
 
-.expertise-section .card {
+/* =========================================
+   SCIENTIFIC CONTRIBUTIONS BACKGROUND
+   Image: publication.png
+========================================= */
+
+.publication-section {
+  position: relative;
+
+  background-image:
+    linear-gradient(
+      rgba(7, 17, 30, 0.82),
+      rgba(7, 17, 30, 0.92)
+    ),
+    url("./publication.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+}
+
+/* Make publication cards slightly transparent */
+
+.publication-section .publication {
+  position: relative;
+  z-index: 1;
+
   background: rgba(13, 29, 45, 0.88);
-  border: 1px solid rgba(56, 217, 197, 0.35);
+  border: 1px solid rgba(56, 217, 197, 0.30);
   backdrop-filter: blur(3px);
 }
 
-.expertise-section .card:hover {
+/* Publication card hover effect */
+
+.publication-section .publication:hover {
   border-color: var(--accent);
 }
+
+
