@@ -635,3 +635,30 @@ footer {
 .projects-section .project-card:hover {
   border-color: var(--accent);
 }
+
+/* 06 / ACADEMIC BACKGROUND */
+.academic-section {
+  position: relative;
+  background-image:
+    linear-gradient(
+      rgba(7, 17, 30, 0.72),
+      rgba(7, 17, 30, 0.86)
+    ),
+    url("./academic-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+}
+
+.academic-section .section-heading,
+.academic-section .cards {
+  position: relative;
+  z-index: 1;
+}
+
+.academic-section .card {
+  background: rgba(13, 29, 45, 0.88);
+  border: 1px solid rgba(56, 217, 197, 0.30);
+  backdrop-filter: blur(4px);
+}
