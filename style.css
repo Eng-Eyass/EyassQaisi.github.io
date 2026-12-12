@@ -462,7 +462,7 @@ footer {
     ),
     url("./certificates-background.png");
 
-  background-size: cover;
+  background-size: 100% 100%;
   background-position: center center;
   background-repeat: no-repeat;
   background-attachment: scroll;
@@ -495,7 +495,7 @@ footer {
     ),
     url("./expertise.png");
 
-  background-size: cover;
+  background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: scroll;
@@ -524,7 +524,7 @@ footer {
     ),
     url("./publication.png");
 
-  background-size: cover;
+  background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: scroll;
@@ -563,7 +563,7 @@ footer {
     ),
     url("./technical-capabilities.png");
 
-  background-size: cover;
+  background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: scroll;
@@ -596,7 +596,7 @@ footer {
         ),
         url("./control-systems.png");
 
-    background-size: cover;
+    background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: scroll;
@@ -614,7 +614,7 @@ footer {
     ),
     url("./projects-achievements.png");
 
-  background-size: cover;
+  background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: scroll;
@@ -645,7 +645,7 @@ footer {
       rgba(7, 17, 30, 0.86)
     ),
     url("./academic-background.png");
-  background-size: cover;
+  background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: scroll;
